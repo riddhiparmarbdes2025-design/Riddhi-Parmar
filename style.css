@@ -1,0 +1,577 @@
+/* 01. General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: white;
+    color: black;
+}
+h1, h2, h3 {
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 600;
+}
+img {
+    max-width: 100%;
+    display: block;
+}
+section {
+    scroll-margin-top: 36px;
+}
+
+/* 02. Navigation Bar */
+
+.navbar {
+    width: 100%;
+    height: 36px;
+    background-color: #FCE9EE;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #512238;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+}
+/* 03. Home Section */
+
+.home {
+    width: 100%;
+    height: 100vh;
+    padding-top: 36px;
+    background-color: #C94F7C;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home img {
+    width: 70%;
+    height: auto;
+}
+
+/* 04. About Me Section */
+
+.about {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(#fce9ee, #ffcad8);
+    padding: 60px 5%;
+}
+
+.about h1 {
+    font-size: 60px;
+    color: white;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.about-content {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.about-text {
+    width: 70%;
+    background-color: #ffb8cd;
+    border-radius: 20px;
+    padding: 25px;
+    color: white;
+}
+
+.about-text h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    font-size: 22px;
+    line-height: 1.6;
+}
+
+.about-photo {
+    width: 25%;
+}
+
+.about-photo img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+/* 05. Projects Section */
+
+.projects {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #ffcad8;
+    padding: 60px 5%;
+}
+
+.projects h1 {
+    font-size: 60px;
+    color: white;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.project-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.project-grid a {
+    width: 30%;
+}
+
+.project-grid img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: contain;
+    background-color: #ffb8cd;
+    border-radius: 20px;
+    border: 3px solid #ffcddb;
+}
+
+/* 06. Individual Project Sections */
+
+.project-detail {
+    width: 100%;
+    padding: 60px 5%;
+    background-color: #ffcad8;
+    color: white;
+    scroll-margin-top: 36px;
+}
+
+.project-detail h1 {
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.project-description {
+    width: 90%;
+    margin: auto;
+    padding: 30px;
+    background-color: #ffb8cd;
+    border-radius: 20px;
+}
+
+.project-description h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.project-description p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.project-images {
+    width: 90%;
+    margin: auto;
+    margin-top: 40px;
+}
+
+.project-images img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 30px;
+}
+
+/* Project 2 - Image Gallery */
+
+#project2 .project-images {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+}
+
+#project2 .project-images img {
+    width: 48%;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+/* Project 3 - Storybook */
+
+.project-subtitle {
+    font-size: 30px;
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+/* Character Development */
+
+.character-images {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width: 90%;
+    margin: auto;
+}
+
+.character-images img {
+    width: 48%;
+    object-fit: contain;
+}
+
+/* Storybook Gallery */
+
+#project3 .project-images {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+}
+
+#project3 .project-images img {
+    width: 48%;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+/* Project 4 - Board Game */
+
+.game-images {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+.game-images img {
+    width: 23%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 20px;
+}
+
+/* Final Board Game Images */
+
+.game-final {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+.game-final img {
+    width: 48%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 20px;
+}
+/* Project 5 - Fashion Magazine */
+
+#project5 .project-images {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+}
+
+#project5 .project-images img {
+    width: 100%;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+/* Project 6 - NGO Rebranding */
+
+.rebranding-images {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+.rebranding-images img {
+    width: 48%;
+    height: auto;
+    object-fit: contain;
+}
+/* 07. Contact Section */
+
+.contact {
+    width: 100%;
+    min-height: 60vh;
+    background-color: #C94F7C;
+    color: white;
+    text-align: center;
+    padding: 80px 5%;
+    scroll-margin-top: 36px;
+}
+
+.contact h1 {
+    font-size: 60px;
+    margin-bottom: 25px;
+}
+
+.contact p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.contact-details {
+    margin-top: 40px;
+}
+
+.contact-details p {
+    margin-bottom: 15px;
+}
+
+.contact a {
+    color: white;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    color: #ffb8cd;
+}
+/* 08. Footer */
+
+.footer {
+    background-color: #C94F7C;
+    color: white;
+    padding: 20px 5%;
+    border-top: 1px solid white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    font-size: 14px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+/* 09. Tablet Responsive Design */
+
+@media (max-width: 991px) {
+
+    .home img {
+        width: 85%;
+    }
+
+    .about h1,
+    .projects h1,
+    .contact h1 {
+        font-size: 45px;
+    }
+
+    .about-text p {
+        font-size: 18px;
+    }
+
+    .project-grid a {
+        width: 45%;
+    }
+
+    .project-detail h1 {
+        font-size: 40px;
+    }
+
+    .project-description p {
+        font-size: 18px;
+    }
+
+    .game-images {
+        flex-wrap: wrap;
+    }
+
+    .game-images img {
+        width: 45%;
+    }
+
+}
+
+/* 10. Mobile Responsive Design */
+
+@media (max-width: 767px) {
+
+    /* Navigation Bar */
+
+    .navbar {
+        gap: 20px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    /* Home Section */
+
+    .home img {
+        width: 90%;
+    }
+
+    /* About Section */
+
+    .about-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-text {
+        width: 100%;
+    }
+
+    .about-photo {
+        width: 70%;
+    }
+
+    .about h1 {
+        font-size: 36px;
+    }
+
+    .about-text p {
+        font-size: 16px;
+    }
+
+    /* Projects Overview */
+
+    .projects h1 {
+        font-size: 36px;
+    }
+
+    .project-grid a {
+        width: 100%;
+    }
+
+    /* Individual Projects */
+
+    .project-detail h1 {
+        font-size: 30px;
+    }
+
+    .project-description {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .project-description h2 {
+        font-size: 22px;
+    }
+
+    .project-description p {
+        font-size: 16px;
+    }
+
+    .project-images {
+        width: 100%;
+    }
+
+    /* Scrolling Galleries */
+
+    #project2 .project-images img,
+    #project3 .project-images img {
+        width: 100%;
+    }
+
+    /* Character Development */
+
+    .character-images {
+        flex-direction: column;
+    }
+
+    .character-images img {
+        width: 100%;
+    }
+
+    /* Board Game */
+
+    .game-final {
+        flex-direction: column;
+    }
+
+    .game-final img {
+        width: 100%;
+    }
+
+    /* NGO Rebranding */
+
+    .rebranding-images img {
+        width: 100%;
+    }
+
+    /* Contact Section */
+
+    .contact h1 {
+        font-size: 36px;
+    }
+
+    .contact p {
+        font-size: 16px;
+    }
+
+    /* Footer */
+
+    .footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+}
+
+/* 11. Navigation Hover Effect */
+
+.navbar a:hover {
+    color: #C94F7C;
+    text-decoration: underline;
+}
+/* 12. Project Hover Effect */
+
+.project-grid img {
+    transition: 0.3s;
+}
+
+.project-grid img:hover {
+    transform: scale(1.03);
+    opacity: 0.9;
+}
+/* 13. Scrollbar Styling */
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #FCE9EE;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #C94F7C;
+    border-radius: 10px;
+}
